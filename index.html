@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CivicTrack demo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>CivicTrack</h1><p>A complaint isn’t closed until the fix is checked.</p>
+<nav><button data-v="report">Report</button><button data-v="cases">Track cases</button><button data-v="official">Official desk</button><button data-v="public">Public view</button></nav>
+<small>Demo with sample data. Saved only in this browser. Location checks are simulated.</small></header>
+<main>
+<section id="report"><h2>Report an issue</h2><form id="form">
+<label>Issue<select id="cat"><option>Pothole</option><option>Garbage</option><option>Streetlight</option></select></label>
+<label>Place and details<input id="desc" required maxlength="120"></label>
+<label>Photo (optional)<input id="photo" type="file" accept="image/*"></label>
+<p>Tap the map to set the location.</p><div id="pick" class="map"></div><button>Send report</button></form></section>
+<section id="cases"><h2>Track cases</h2><div id="list"></div></section>
+<section id="official"><h2>Official desk</h2><p>Sorted by priority.</p><div id="desk"></div></section>
+<section id="public"><h2>Public view</h2><p id="stats"></p><div id="all" class="map"></div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="app.js"></script></body></html>
